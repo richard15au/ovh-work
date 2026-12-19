@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.agents
+vault
+*.md
+Dockerfile
+.dockerignore
