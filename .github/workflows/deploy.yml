@@ -39,6 +39,6 @@ jobs:
             echo "COOLIFY_WEBHOOK_URL or COOLIFY_API_TOKEN secret not set; skipping deploy trigger."
             exit 1
           fi
-          curl -fsSL -X GET \
+          curl -fsSL -X POST \
             -H "Authorization: Bearer ${COOLIFY_API_TOKEN}" \
             "${COOLIFY_WEBHOOK_URL}"
